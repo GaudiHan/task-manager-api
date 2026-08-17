@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+.git/
+.gitignore
+*.db
+*.db-shm
+*.db-wal
+.idea/
+.DS_Store

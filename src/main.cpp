@@ -23,7 +23,7 @@ int main(int argc, char** argv) {
         Server server(db, auth, tasks);
 
         std::cout << "task_manager_api listening on http://0.0.0.0:" << port
-                  << " (db: " << dbPath << ")\n";
+                  << " (db: " << dbPath << ")" << std::endl;
         if (!server.raw().listen("0.0.0.0", port)) {
             std::cerr << "Failed to bind to port " << port << "\n";
             return 1;
